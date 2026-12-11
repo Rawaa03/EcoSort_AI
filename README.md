@@ -2,9 +2,31 @@
 
 Traditional machine learning for waste classification using handcrafted image features.
 
-EcoSort AI est un projet académique individuel consacré à la classification de neuf catégories de déchets à partir du jeu RealWaste. Le parcours principal étudie des descripteurs conçus manuellement (couleur, LBP et HOG) avec des classifieurs supervisés classiques. Une étude d’amélioration séparée explore aussi des réseaux profonds; ses scores proviennent d’un nouveau split de validation et ne sont pas directement comparables aux résultats des phases officielles.
+EcoSort AI est un projet académique individuel de classification d’images de déchets RealWaste (4 752 images, neuf classes). Le projet est présenté en deux démarches complémentaires : une approche principale de machine learning classique avec des caractéristiques faites à la main, puis une étude d’amélioration distincte qui compare aussi des réseaux profonds.
 
-L’Improvement Study rapporte sur sa validation EfficientNetB0 fine-tuné à 83,31 % d’accuracy et 83,44 % de Macro-F1. L’expérience E3 (Color + LBP + RBF SVM) rapporte 77,53 % d’accuracy et 77,96 % de Macro-F1 sur son protocole de validation. Ces résultats sont présentés séparément et ne remplacent pas les phases officielles.
+## Démarche 1 — caractéristiques faites à la main et ML classique
+
+La première démarche suit le sujet principal du projet : représenter chaque image par des descripteurs conçus explicitement, puis comparer des classifieurs supervisés traditionnels. Les représentations étudiées sont les histogrammes et statistiques de couleur RGB/HSV, les histogrammes LBP pour la texture, HOG pour les gradients et formes, ainsi que leurs combinaisons. Les classifieurs comprennent Logistic Regression, SVM linéaire et RBF, Random Forest, Extra Trees et KNN.
+
+Après les baselines et le réglage sur les données d’entraînement, le pipeline sélectionné est un SVM RBF avec caractéristiques couleur. Son évaluation finale unique sur le test tenu à part a donné **75,92 % d’accuracy** et **76,09 % de Macro-F1**. Ces scores sont les résultats officiels de la première démarche; le jeu de test ne doit pas servir à optimiser le modèle.
+
+## Démarche 2 — étude d’amélioration et comparaison profonde
+
+Cette étude séparée explore des variantes classiques et des modèles de vision profonde sur son propre split : 3 040 images d’entraînement et 761 images de validation. Ses résultats de validation sont distincts de ceux de la Démarche 1 et ne sont pas directement comparables à son score final sur test.
+
+L’expérience classique E3 (Color + LBP + RBF SVM) a obtenu **77,53 % d’accuracy** et **77,96 % de Macro-F1** sur cette validation. La comparaison initiale des architectures a donné :
+
+| Architecture | Accuracy validation | Macro-F1 validation |
+| --- | ---: | ---: |
+| EfficientNetB0 | 81,87 % | 81,92 % |
+| MobileNetV3Large | 80,42 % | 80,94 % |
+| DenseNet121 | 78,84 % | 79,10 % |
+| ResNet50V2 | 77,40 % | 77,31 % |
+| MobileNetV3Small | 72,40 % | 72,30 % |
+
+Après fine-tuning, EfficientNetB0 a obtenu **83,31 % d’accuracy**, **83,44 % de Macro-F1** et **83,09 % de Weighted F1**; la meilleure époque indiquée est la 10. Il s’agit du meilleur résultat sur la validation de cette étude, pas d’une nouvelle mesure sur le test officiel.
+
+La correspondance entre les indices de sortie du checkpoint EfficientNetB0 et les noms de classes d’origine, ainsi que sa compatibilité exacte de prétraitement, restent à confirmer. Les prédictions de l’interface sont donc des démonstrations, pas une évaluation de performance.
 
 ## Contenu du dépôt public
 
@@ -163,35 +185,8 @@ Run one image from the project root in PowerShell (replace the example path):
 
 Keep external images in a separate folder such as `data/external_test/`; do not add them to RealWaste, the Phase 2 feature matrices, or any historical split. A useful future external study would need independently sourced and verified labels, multiple distinct objects per class, and coverage of all nine categories. Do not adjust the frozen model from these six examples. The observations and limitations are recorded in `reports/external_testing/external_prediction_observations_2026-11-30.md`.
 
-## Phases du projet
+## État du projet
 
-1. Inspection et exploration du dataset — terminée.
-2. Prétraitement et caractéristiques faites à la main — terminée.
-3. Baselines CV — terminées.
-4. Réglage des hyperparamètres sur les seules données d'entraînement — terminé.
-4.2. Expériences complémentaires contrôlées — code et tests implémentés; aucune expérience, extraction de caractéristiques, validation croisée, prédiction ou sélection de modèle n'a encore été exécutée. Attendre une approbation explicite après revue de l'implémentation.
-5. Évaluation finale unique sur le test tenu à part — terminée; ne pas réutiliser ce test pour optimiser le modèle.
-6. Application Streamlit et rapports de performance — non commencée; envisagée après revue des expériences Phase 4.2, afficher les performances réelles sans réentraîner implicitement le modèle.
-
-### Phase 4.2 — protocole implémenté, expériences en attente
-
-Cette extension de recherche utilise uniquement les 3 801 lignes d'entraînement sauvegardées par la Phase 3. Le lecteur demande exclusivement les membres `image_paths` et `y` du NPZ Phase 2; comme ces membres sont compressés séparément, NumPy les décompresse au complet, puis le code conserve uniquement les entrées `train_idx`. Aucun membre `X_*`, indice `test_idx`, image de test ou résultat Phase 5 ne doit être lu. Les chemins et étiquettes train sont comparés à l'ordre déterministe du catalogue avant toute ouverture d'image.
-
-Le registre contient 54 candidats explicites, références incluses : 42-A RBF SVM Color+LBP (18 + 1 référence), 42-B KNN Color+LBP (12 + 1), 42-C Extra Trees Color+LBP (4 + 1), 42-D sélection de variables sur Combined (8), et 42-E SGD hinge Color+HOG (8 + 1). Si le pilote HOG échoue, 42-E et sa référence sont omis, donnant 45 candidats et quatre groupes.
-
-Le protocole prévu est une validation imbriquée stratifiée 3×3, graine 42 pour les plis externes et plis internes déterministes partagés entre candidats dans chaque pli externe. Pour chaque pli externe, chaque groupe sélectionne un finaliste avec ses trois scores internes; une sélection globale compare ensuite les cinq finalistes sur ces mêmes trois plis. La règle 1-SE utilise l'écart-type d'échantillon des trois scores du meilleur candidat (divisé par `sqrt(3)`), puis un ordre de simplicité pratique fixé à l'avance. Aucun regroupement des neuf scores provenant de plis externes qui se chevauchent n'est utilisé pour sélectionner un candidat. Les scores externes estiment la procédure et ne servent pas à sélectionner. Comptage CV : 486 fits internes + 15 réajustements externes = 501; sans HOG : 405 + 12 = 417.
-
-Le pilote HOG est défini mais n'a pas été lancé : au plus 500 images train, SGD hinge (`alpha=0.0001`, équilibrage des classes, `k=all`) dans un worker supervisé, avec délai strict de 15 minutes incluant extraction et fit. Le parent peut terminer et joindre le worker si le temps est écoulé, si RAM disponible <1,5 Go, RSS ≥1,8 Go, si C: <2 Go, D: <5 Go, ou si le budget Phase 4.2 dépasse 500 Mo. Le précontrôle demande au moins 3 Go disponibles. La projection reste `fit observé × (2534/500) × 2`; au-dessus de 60 secondes, 42-E et E-R1 sont omis. Les exceptions de contrôles disque/mémoire/espace, erreurs ou code de sortie du worker et erreurs pilote sont enregistrés comme omissions après arrêt confirmé et nouvelle vérification des ressources pour la suite non-HOG; si nettoyage ou vérification échoue, tout le run s'arrête. Le statut distingue worker démarré, fit démarré et fit terminé. Le fit pilote reste séparé du budget CV : 502 appels de fit si le pilote passe; 418 s'il est démarré puis omis; 417 s'il est omis avant le fit.
-
-La simplicité est une préférence déterministe pratique, pas une mesure universelle : moins de caractéristiques d'abord; SGD préfère alpha supérieur, Logistic Regression/SVM préfèrent C inférieur, KNN préfère plus de voisins et poids uniformes, RBF place `gamma=scale` avant les gamma numériques, et Extra Trees préfère profondeur/partie de variables plus petites, moins d'arbres et plus grande taille de feuille. L'ordre de famille sert uniquement de départage fixe. Le rapport futur séparera les moyennes externes des métriques OOF regroupées, inclura le détail par classe et distinguera les temps de sélection interne des temps des fits externes. Il enregistrera aussi les versions OS/Python/NumPy/scikit-learn/SciPy/Pillow, les informations CPU/RAM disponibles, les limites de threads configurées, la graine, la version du protocole et l'état du pilote; les données d'environnement indisponibles seront laissées nulles et signalées.
-
-Code : `src/experiments/phase42_config.py` décrit les candidats et pipelines; `train_only_features.py` vérifie l'alignement et borne l'accès aux données; `phase42_runner.py` contient le runner et les garde-fous; `scripts/run_phase42.ps1` redirige les temporaires et exige le commutateur `-Execute`. Les résultats futurs seront isolés dans `results/phase4_2/` et `reports/phase4_2/`. Le protocole détaillé est dans `reports/phase4_2/phase42_protocol.md`. Pour exécuter uniquement les tests contractuels sûrs :
-
-```powershell
-$env:TEMP = (Join-Path (Get-Location) 'results\phase4_2\tmp')
-$env:TMP = $env:TEMP
-$env:PYTHONPYCACHEPREFIX = (Join-Path (Get-Location) 'results\phase4_2\pycache')
-.\.venv\Scripts\python.exe -B -m unittest discover -s tests -p test_phase42.py -v
-```
-
-Ne pas lancer `scripts/run_phase42.ps1 -Execute` avant revue de l'implémentation et approbation explicite. Aucune valeur Phase 4.2 n'est actuellement un résultat mesuré.
+- La Démarche 1 — inspection, extraction de caractéristiques, baselines, réglage et évaluation finale — est terminée.
+- La Démarche 2 — expériences classiques et comparaison/fine-tuning de modèles profonds sur un split de validation séparé — est documentée dans `EcoSort_AI_Improvement_Study/`.
+- L’application Streamlit envisagée pour le parcours classique n’est pas commencée.
