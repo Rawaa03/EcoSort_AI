@@ -1,0 +1,23 @@
+{
+    "experiment": "E12_Color_LBP_HOG_ExtraTrees",
+    "features": "Color + LBP + HOG",
+    "feature_count": 4426,
+    "model": "ExtraTreesClassifier",
+    "parameters": {
+        "n_estimators": 500,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1
+    },
+    "training_samples": 3040,
+    "validation_samples": 761,
+    "legacy_test_images_used": 0,
+    "accuracy": 0.5584756898817346,
+    "macro_precision": 0.7232614065279213,
+    "macro_recall": 0.5082268470396702,
+    "macro_f1": 0.5129084645036905,
+    "weighted_f1": 0.5253756606869111,
+    "training_time_seconds": 35.93470358848572,
+    "prediction_time_seconds": 0.18303227424621582
+}

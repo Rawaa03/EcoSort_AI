@@ -1,0 +1,18 @@
+{
+    "experiment": "DL3.6.1",
+    "architecture": "EfficientNetB0",
+    "checkpoint_source": "/tmp/ecosort_dl3_efficientnetb0_dafjqgsp/efficientnetb0_finetuned_best.keras",
+    "checkpoint_destination": "/content/drive/MyDrive/EcoSort_AI_Improvement_Study/deep_learning/fine_tuning/efficientnetb0/efficientnetb0_finetuned_best.keras",
+    "checkpoint_sha256": "52b329a4b34ffa87bd9662012b06898708271770a79f7a5f99f51a181955962c",
+    "original_dl2_checkpoint_sha256": "bc01ff0658dcf1ed7c2ee01471ab1ebb7a3fed2721577abc5da98f45729e615a",
+    "validation_images": 761,
+    "legacy_test_accessed": false,
+    "official_phases_modified": false,
+    "files": [
+        "efficientnetb0_finetuned_best.keras",
+        "efficientnetb0_finetuning_metrics.json",
+        "efficientnetb0_classification_report.csv",
+        "efficientnetb0_confusion_matrix.csv",
+        "efficientnetb0_training_history.csv"
+    ]
+}

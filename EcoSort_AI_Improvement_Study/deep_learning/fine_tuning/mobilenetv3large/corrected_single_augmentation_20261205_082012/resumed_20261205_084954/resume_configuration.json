@@ -1,0 +1,13 @@
+{
+  "architecture": "MobileNetV3Large",
+  "source_checkpoint": "/content/gdrive/MyDrive/EcoSort_AI_Improvement_Study/deep_learning/fine_tuning/mobilenetv3large/corrected_single_augmentation_20261205_082012/recovery/mobilenetv3large_epoch6_recovery.keras",
+  "source_epochs_completed": 6,
+  "initial_epoch": 6,
+  "maximum_epochs": 10,
+  "remaining_epochs": 4,
+  "learning_rate": 1e-05,
+  "training_images": 3040,
+  "validation_images": 761,
+  "augmentation": "Embedded model augmentation only",
+  "legacy_test_used": false
+}

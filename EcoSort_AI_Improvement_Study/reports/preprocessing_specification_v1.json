@@ -1,0 +1,90 @@
+{
+    "study": "EcoSort AI Improvement Study",
+    "version": "1.0",
+    "status": "Proposed - awaiting approval",
+    "official_phases_1_to_5": "Frozen and untouched",
+    "dataset": {
+        "name": "RealWaste",
+        "images": 4752,
+        "classes": 9,
+        "development_training_images": 3040,
+        "validation_images": 761,
+        "legacy_test_images": 951,
+        "legacy_test_usage": "Excluded from model selection"
+    },
+    "classical_preprocessing": {
+        "orientation": "EXIF transpose",
+        "color_space": "RGB",
+        "image_size": [
+            96,
+            96
+        ],
+        "resize": "Pillow LANCZOS"
+    },
+    "color_features": {
+        "rgb_histogram_bins_per_channel": 8,
+        "hsv_histogram_bins_per_channel": 8,
+        "histogram_dimensions": 48,
+        "statistics": [
+            "mean",
+            "standard_deviation"
+        ],
+        "statistics_dimensions": 12,
+        "total_dimensions": 60,
+        "hsv_conversion": "OpenCV RGB2HSV",
+        "hue_range": [
+            0,
+            180
+        ],
+        "saturation_range": [
+            0,
+            256
+        ],
+        "value_range": [
+            0,
+            256
+        ],
+        "normalization": "To be explicitly specified before extraction"
+    },
+    "lbp_features": {
+        "method": "uniform",
+        "points": 8,
+        "radius": 1,
+        "dimensions": 10
+    },
+    "hog_features": {
+        "orientations": 9,
+        "pixels_per_cell": [
+            8,
+            8
+        ],
+        "cells_per_block": [
+            2,
+            2
+        ],
+        "block_norm": "L2-Hys",
+        "dimensions": 4356
+    },
+    "deep_learning_preprocessing": {
+        "image_size": [
+            224,
+            224
+        ],
+        "color_space": "RGB",
+        "augmentation": "Training only",
+        "validation_augmentation": false,
+        "architecture_specific_preprocessing": true
+    },
+    "models": {
+        "classical": [
+            "RBF SVM",
+            "Extra Trees"
+        ],
+        "deep_learning": [
+            "MobileNetV3Small",
+            "EfficientNetB0"
+        ]
+    },
+    "primary_metric": "Macro-F1",
+    "reproducibility_note": "This is a newly documented implementation based on available specifications. It is not claimed to reproduce the exact historical extraction code."
+}

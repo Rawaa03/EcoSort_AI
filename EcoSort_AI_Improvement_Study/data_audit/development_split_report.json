@@ -1,0 +1,31 @@
+{
+  "source_training_images": 3801,
+  "development_training_images": 3040,
+  "validation_images": 761,
+  "random_state": 42,
+  "stratified": true,
+  "validation_role": "Common validation partition for classical ML and deep learning; used for model selection, not final independent evaluation.",
+  "development_class_counts": {
+    "Cardboard": 295,
+    "Food Organics": 263,
+    "Glass": 269,
+    "Metal": 505,
+    "Miscellaneous Trash": 317,
+    "Paper": 320,
+    "Plastic": 589,
+    "Textile Trash": 203,
+    "Vegetation": 279
+  },
+  "validation_class_counts": {
+    "Cardboard": 74,
+    "Food Organics": 66,
+    "Glass": 67,
+    "Metal": 127,
+    "Miscellaneous Trash": 79,
+    "Paper": 80,
+    "Plastic": 147,
+    "Textile Trash": 51,
+    "Vegetation": 70
+  },
+  "legacy_test_used": false
+}

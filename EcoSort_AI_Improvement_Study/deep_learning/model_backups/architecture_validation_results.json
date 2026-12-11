@@ -1,0 +1,34 @@
+{
+    "EfficientNetB0": {
+        "Architecture": "EfficientNetB0",
+        "Accuracy": 0.8186596583442839,
+        "Macro Precision": 0.817250474735093,
+        "Macro Recall": 0.8283302612193268,
+        "Macro F1": 0.8191969185418055,
+        "Weighted F1": 0.815869308442021,
+        "Training time (seconds)": 809.1809190439999,
+        "Epochs completed": 5
+    },
+    "ResNet50V2": {
+        "Architecture": "ResNet50V2",
+        "Epochs": 5,
+        "Accuracy": 0.7739816031537451,
+        "Macro Precision": 0.7818065283602303,
+        "Macro Recall": 0.7743518949519815,
+        "Macro F1": 0.7731025661013206,
+        "Weighted F1": 0.7709441178868567,
+        "Training Time (seconds)": 204.7164022922516,
+        "Prediction Time (seconds)": 10.690455436706543
+    },
+    "DenseNet121": {
+        "Architecture": "DenseNet121",
+        "Epochs": 5,
+        "Accuracy": 0.7884362680683311,
+        "Macro Precision": 0.7898532322785983,
+        "Macro Recall": 0.7983307352119051,
+        "Macro F1": 0.7910299318022157,
+        "Weighted F1": 0.7875835737957554,
+        "Training Time (seconds)": 228.85108494758606,
+        "Prediction Time (seconds)": 14.534079313278198
+    }
+}

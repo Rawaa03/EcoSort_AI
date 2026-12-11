@@ -1,0 +1,23 @@
+{
+    "experiment": "E9_LBP_ExtraTrees",
+    "features": "LBP",
+    "feature_count": 10,
+    "model": "ExtraTreesClassifier",
+    "parameters": {
+        "n_estimators": 500,
+        "max_features": "sqrt",
+        "class_weight": "balanced",
+        "random_state": 42,
+        "n_jobs": -1
+    },
+    "training_samples": 3040,
+    "validation_samples": 761,
+    "legacy_test_images_used": 0,
+    "accuracy": 0.4756898817345598,
+    "macro_precision": 0.49785629552748767,
+    "macro_recall": 0.4655926918020521,
+    "macro_f1": 0.46970539373400894,
+    "weighted_f1": 0.46791753647092654,
+    "training_time_seconds": 2.6476502418518066,
+    "prediction_time_seconds": 0.17078757286071777
+}

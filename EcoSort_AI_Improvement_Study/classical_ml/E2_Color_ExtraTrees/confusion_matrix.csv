@@ -1,0 +1,10 @@
+,Cardboard,Food Organics,Glass,Metal,Miscellaneous Trash,Paper,Plastic,Textile Trash,Vegetation
+Cardboard,54,4,4,2,1,4,5,0,0
+Food Organics,0,56,0,1,0,1,5,0,3
+Glass,4,2,44,4,2,0,8,0,3
+Metal,5,3,5,91,5,1,11,1,5
+Miscellaneous Trash,3,2,0,4,52,2,12,0,4
+Paper,9,0,0,12,1,49,4,2,3
+Plastic,7,3,3,6,6,4,113,1,4
+Textile Trash,2,1,1,5,4,5,4,28,1
+Vegetation,1,2,0,2,1,0,0,0,64

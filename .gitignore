@@ -1,0 +1,41 @@
+.venv/
+__pycache__/
+*.py[cod]
+data/raw/*
+!data/raw/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+reports/*.csv
+reports/*.png
+
+# Public-source release: local datasets, feature arrays and held-out outputs
+/data/
+/results/phase5/
+/reports/phase5/
+/reports/external_testing/
+*.npz
+**/*predictions*.csv
+**/*manifest*.csv
+EcoSort_AI_Improvement_Study/notebooks/EcoSort_Improvement_Study_00_Setup.ipynb
+
+# Fitted models and checkpoints are distributed separately, not in Git
+*.joblib
+*.keras
+*.h5
+*.hdf5
+*.ckpt
+
+# Local environments, caches and temporary experiment files
+**/pycache/
+**/tmp/
+**/temp/
+**/.cache/
+**/cache/
+**/mplconfig/
+results/phase4/smoke/
+
+# Large local archives and presentation images with separately managed rights
+*.zip
+/presentation_assets/
+/first interface model test prediction with cardboard box image.png
+/first interface model test prediction with plastic bottle image.png

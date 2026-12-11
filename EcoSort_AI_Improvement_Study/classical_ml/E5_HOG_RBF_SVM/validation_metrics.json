@@ -1,0 +1,20 @@
+{
+    "experiment": "E5_HOG_RBF_SVM",
+    "features": "HOG",
+    "feature_count": 4356,
+    "model": "RBF SVM",
+    "C": 10,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "training_samples": 3040,
+    "validation_samples": 761,
+    "accuracy": 0.5137976346911958,
+    "macro_precision": 0.520165327216819,
+    "macro_recall": 0.4906627380451678,
+    "macro_f1": 0.49079132161124533,
+    "weighted_f1": 0.4995315864331806,
+    "training_time_seconds": 34.23165416717529,
+    "prediction_time_seconds": 11.5329110622406,
+    "legacy_test_images_used": 0,
+    "official_phases_1_to_5_modified": false
+}

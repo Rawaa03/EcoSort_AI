@@ -1,0 +1,21 @@
+{
+    "run_id": "corrected_single_augmentation_20261205_082012",
+    "architecture": "MobileNetV3Large",
+    "initial_checkpoint_sha256": "d2338e6605c07b7319944e4353be6de885e817ed63bde4954cc0c7298f2f187f",
+    "training_images": 3040,
+    "validation_images": 761,
+    "image_size": [
+        224,
+        224
+    ],
+    "batch_size": 16,
+    "fine_tuning_boundary": "expanded_conv_14_expand",
+    "boundary_index": 169,
+    "trainable_parameters": 955449,
+    "frozen_batch_normalization_layers": 46,
+    "learning_rate": 1e-05,
+    "maximum_epochs": 10,
+    "early_stopping_patience": 3,
+    "augmentation": "Embedded model augmentation only; training only",
+    "legacy_test_used": false
+}

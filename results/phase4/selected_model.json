@@ -1,0 +1,52 @@
+{
+  "selected_model": "RBF SVM",
+  "feature_set": "color",
+  "params": {
+    "classifier__C": 10.0,
+    "classifier__class_weight": "balanced",
+    "classifier__gamma": "scale"
+  },
+  "internal_selection_macro_f1": 0.7335515121887334,
+  "internal_selection_accuracy": 0.7332457293035479,
+  "phase3_test_indices_loaded": false,
+  "test_rows_used_or_scored": false,
+  "refit_rows": 3801,
+  "model_path": "results\\phase4\\best_tuned_pipeline.joblib",
+  "candidate_random_settings_planned": 56,
+  "candidate_random_settings_completed": 55,
+  "candidate_random_settings_omitted": 1,
+  "default_reference_groups": 11,
+  "candidate_count_total_including_references": 66,
+  "cv_fit_operations_completed": 198,
+  "omitted_candidates": [
+    {
+      "group_key": "random_forest__combined",
+      "candidate_id": "random_004",
+      "model": "Random Forest",
+      "feature_set": "combined",
+      "params_json": "{\"classifier__class_weight\":\"balanced\",\"classifier__max_depth\":40,\"classifier__max_features\":0.5,\"classifier__min_samples_leaf\":2,\"classifier__n_estimators\":150}",
+      "reason": "max_features=0.5, n_estimators=150, max_depth=40, class_weight='balanced', min_samples_leaf=2; premier pli non termin\u00e9 apr\u00e8s plusieurs minutes, tandis que la r\u00e9f\u00e9rence RF \u00d7 Combined prenait environ 16 s/pli."
+    }
+  ],
+  "python": "3.15.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "scikit_learn": "1.9.1",
+  "storage_environment": {
+    "TEMP": "D:\\Projects\\EcoSort_AI\\results\\phase4\\tmp",
+    "TMP": "D:\\Projects\\EcoSort_AI\\results\\phase4\\tmp",
+    "TMPDIR": "D:\\Projects\\EcoSort_AI\\results\\phase4\\tmp",
+    "JOBLIB_TEMP_FOLDER": "D:\\Projects\\EcoSort_AI\\results\\phase4\\joblib_tmp",
+    "PYTHONPYCACHEPREFIX": "D:\\Projects\\EcoSort_AI\\results\\phase4\\pycache",
+    "MPLCONFIGDIR": "D:\\Projects\\EcoSort_AI\\results\\phase4\\mplconfig",
+    "XDG_CACHE_HOME": "D:\\Projects\\EcoSort_AI\\results\\phase4\\cache",
+    "PIP_CACHE_DIR": "D:\\Projects\\EcoSort_AI\\results\\phase4\\pip_cache"
+  },
+  "disk_preflight_before_run": {
+    "C_free_gb": 3.989,
+    "D_free_gb": 137.339
+  },
+  "phase3_preservation_hash_count": 13,
+  "phase2_phase3_hash_check_passed": true,
+  "preserved_file_count": 13
+}

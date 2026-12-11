@@ -1,0 +1,21 @@
+{
+    "experiment": "E1_Color_RBF_SVM",
+    "features": "Color",
+    "feature_count": 60,
+    "classifier": "RBF SVM",
+    "C": 10,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "scaler": "StandardScaler",
+    "training_images": 3040,
+    "validation_images": 761,
+    "legacy_test_used": false,
+    "accuracy": 0.7161629434954008,
+    "macro_precision": 0.7182323059156864,
+    "macro_recall": 0.7318418094931535,
+    "macro_f1": 0.7223403723602639,
+    "weighted_f1": 0.7154186937172581,
+    "training_time_seconds": 1.307408094406128,
+    "prediction_time_seconds": 0.423342227935791,
+    "official_phases_1_to_5_modified": false
+}

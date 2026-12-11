@@ -1,0 +1,21 @@
+{
+    "experiment": "E8_LBP_RBF_SVM",
+    "features": "LBP",
+    "feature_count": 10,
+    "model": "RBF SVM",
+    "parameters": {
+        "C": 10,
+        "gamma": "scale",
+        "class_weight": "balanced"
+    },
+    "training_samples": 3040,
+    "validation_samples": 761,
+    "legacy_test_images_used": 0,
+    "accuracy": 0.4559789750328515,
+    "macro_precision": 0.45442400970640695,
+    "macro_recall": 0.4725085133690576,
+    "macro_f1": 0.45724296871906983,
+    "weighted_f1": 0.4494152302570642,
+    "training_time_seconds": 0.8438661098480225,
+    "prediction_time_seconds": 0.2806534767150879
+}

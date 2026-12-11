@@ -1,0 +1,22 @@
+{
+    "experiment": "E2_Color_ExtraTrees",
+    "features": "Color",
+    "feature_count": 60,
+    "classifier": "ExtraTreesClassifier",
+    "n_estimators": 500,
+    "max_features": "sqrt",
+    "class_weight": "balanced",
+    "random_state": 42,
+    "n_jobs": -1,
+    "training_images": 3040,
+    "validation_images": 761,
+    "legacy_test_used": false,
+    "accuracy": 0.7240473061760841,
+    "macro_precision": 0.7404102417447337,
+    "macro_recall": 0.7171341202688007,
+    "macro_f1": 0.7213961260933024,
+    "weighted_f1": 0.7215451848541856,
+    "training_time_seconds": 6.797133207321167,
+    "prediction_time_seconds": 0.24956107139587402,
+    "official_phases_1_to_5_modified": false
+}

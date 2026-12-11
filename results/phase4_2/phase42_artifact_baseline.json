@@ -1,0 +1,239 @@
+{
+  "created_utc": "2026-11-26T21:18:31.6139442Z",
+  "safe_phase1_4_sha256": [
+    {
+      "path": "data/processed/.gitkeep",
+      "sha256": "01BA4719C80B6FE911B091A7C05124B64EEECE964E09C058EF8F9805DACA546B"
+    },
+    {
+      "path": "data/processed/feature_manifest_sample.json",
+      "sha256": "EF668CF8376AA5BC28AF982D0651A0D9B0C91BE6CF9D49A54BB4EDB8DD2EDC8A"
+    },
+    {
+      "path": "data/processed/feature_manifest.json",
+      "sha256": "5C0A7197DC0D123B1ADBB6C9C4DF0AE5D55C0EB2B26923712C7A678EC010D89D"
+    },
+    {
+      "path": "data/processed/feature_matrices_sample.npz",
+      "sha256": "F0BC01933A02C22B691F957534129A7D5DD94D2CD24BAEE0E580C571CB2645C2"
+    },
+    {
+      "path": "data/processed/feature_matrices.npz",
+      "sha256": "6A7CE4BB147642995AA1F92CE74EF2DFE6AB38CF8DAE9DA171DD7A5C3491EA76"
+    },
+    {
+      "path": "reports/class_distribution.csv",
+      "sha256": "D5F8E6263FCF9481410479A1FEE728C521569638A350F42A5B845475841CC76B"
+    },
+    {
+      "path": "reports/class_distribution.png",
+      "sha256": "A275B3A4E95767DCEF30ECF4F13A0190210F1B7A060EA9BFC65B060307D3D3F6"
+    },
+    {
+      "path": "reports/feature_diagnostics.png",
+      "sha256": "D86F43636F34112807E82F04153579856BD0A881090A52C3FA5BEFB03DEEDE09"
+    },
+    {
+      "path": "reports/phase3/accuracy_comparison.png",
+      "sha256": "82782F91833267290EC75BC9FCD97509207BC8E99DF16A00E811FFBA26FF9342"
+    },
+    {
+      "path": "reports/phase3/baseline_report.md",
+      "sha256": "54966FF4CFC6791CB9EFBF5CA0A90E109187B9D4BD1CB1120539CF70E734C6EA"
+    },
+    {
+      "path": "reports/phase3/macro_f1_comparison.png",
+      "sha256": "4EE1706958B3121B890DC2045133556E51B84A2481E3BA63CC39A489092B2304"
+    },
+    {
+      "path": "reports/phase4/internal_selection_macro_f1.png",
+      "sha256": "82960B5EED69704F018F308C7B347C4A41313F191AE7C7CB9C911B5F004B9FB3"
+    },
+    {
+      "path": "reports/phase4/macro_f1_default_vs_tuned_cv.png",
+      "sha256": "328DEA2DEA6FAE1B0B5CE83ED9D0E1D2519E3F041BA228EB793CB6E5BCA31124"
+    },
+    {
+      "path": "reports/phase4/phase4_tuning_report.md",
+      "sha256": "3AD1B4A4D4E56201BCA840AD39F7292F44B238D7F2308746CA6B7B50E1EC5CF9"
+    },
+    {
+      "path": "reports/preprocessed_cardboard_1.png",
+      "sha256": "FF1F0EA85486AA3B742A2C21B977503D8147139EEAE6ED98033913FA5252116E"
+    },
+    {
+      "path": "reports/sample_grid.png",
+      "sha256": "413692B7499ED653EDB2C74CA0C02CF9E9EFD50B3CD2EEDAB99F1A1974EC6D69"
+    },
+    {
+      "path": "results/phase3/accuracy_by_feature.csv",
+      "sha256": "7F8C3C99912D20F299A7E1866BB987BA9ABE21F021B35819C7F1B821ED14DA63"
+    },
+    {
+      "path": "results/phase3/baseline_results.csv",
+      "sha256": "D06447F30109F7CF47AF7521B13E411315304B020B5EDBD25FADCEAD69814B17"
+    },
+    {
+      "path": "results/phase3/comparison_by_feature.csv",
+      "sha256": "47D137ACF78E816E7774073E8A20EC9950BF7367CB3E0759FA05619751EB0FC6"
+    },
+    {
+      "path": "results/phase3/experiment_metadata.json",
+      "sha256": "C2BF3D0BF546D83EEC74EDBBE76722441746D719AEBF22D613B5217BEF46A6C5"
+    },
+    {
+      "path": "results/phase3/feasibility_probes.jsonl",
+      "sha256": "2AFB54FA71758E1BFE1F15D9D0A7549F82FDC7716ECB8ABC056E68D45470701F"
+    },
+    {
+      "path": "results/phase3/macro_f1_by_feature.csv",
+      "sha256": "004EA405E111A84521CE302EEF675CE8874D1A27FF21A1F2B6F92942F06C25DC"
+    },
+    {
+      "path": "results/phase3/split_indices.npz",
+      "sha256": "9EF4F91141AEF15FFA78EBBDDD8EDFA62835011C5D2AD8AB3BB374F1FAECDE9F"
+    },
+    {
+      "path": "results/phase3/split_metadata.json",
+      "sha256": "3BD3E7F3F2D98B542E36749882C52ED75C352893598C07ABBB289A37AD1E0676"
+    },
+    {
+      "path": "results/phase4/best_tuned_pipeline.joblib",
+      "sha256": "FC781B3A848755D5F58C722D3B9DCE39270729AC3E841A08F86D439E903B50C1"
+    },
+    {
+      "path": "results/phase4/cv_folds.json",
+      "sha256": "34A249242B44DB2B87FFA4CA9C5B6CC9C95C0374FA2F64977BB236679D2E1231"
+    },
+    {
+      "path": "results/phase4/default_references.csv",
+      "sha256": "20794DE59484E94ED7177FE0A79DFA09B80F91AE0AE94AA17BDAAD7504593AB8"
+    },
+    {
+      "path": "results/phase4/internal_selection_results.csv",
+      "sha256": "0C8CA9127589FAE380DB3B601CE1D153C0AD65847B3F46B0587E3007918EEB8C"
+    },
+    {
+      "path": "results/phase4/internal_split_indices.npz",
+      "sha256": "8A1626FD33DE5F1283169B28EA3002043F4FB2C2DAEEF6B1B18A382110E07E10"
+    },
+    {
+      "path": "results/phase4/internal_split_metadata.json",
+      "sha256": "EE31EDFB989A8DFE54DAE0C42C54E6566539F740D5F99E67D78D4DFF7CADE059"
+    },
+    {
+      "path": "results/phase4/omitted_candidates.json",
+      "sha256": "700AFC2B8338DC113E230662B68E34993149280F5A76B5BFF10AFEFCD8C53DCF"
+    },
+    {
+      "path": "results/phase4/preservation_check.json",
+      "sha256": "9B4DABF05F6BBDB52260AE6E402779CF4A7EAF5F0B884F7C29292E571894BDF9"
+    },
+    {
+      "path": "results/phase4/preservation_hashes_after.json",
+      "sha256": "2E65DD5F42E7A432FFC35B3B98A16734BCFE5F88E821330D31F419F9BA4B4329"
+    },
+    {
+      "path": "results/phase4/preservation_hashes_before.json",
+      "sha256": "A91166364178C57C8A486ADB07FBBDA9AD5F40CD68A28FD1404BF3005264E6B5"
+    },
+    {
+      "path": "results/phase4/selected_model.json",
+      "sha256": "E7ED2EE860906577B59B9A989B21215F9C27B6811E466C1133C8D4E585C4E26E"
+    },
+    {
+      "path": "results/phase4/tuning_checkpoint.csv",
+      "sha256": "BB8477B16C14AD7AF1C680361B36999057619907320A8773B1340F48E38C6567"
+    },
+    {
+      "path": "results/phase4/tuning_comparison.csv",
+      "sha256": "AC988EBCAA6A55AAC2A2DB55AA6BA0C6DBF35510F62C6717786796DFC39F0D2D"
+    },
+    {
+      "path": "results/phase4/tuning_results.csv",
+      "sha256": "BB8477B16C14AD7AF1C680361B36999057619907320A8773B1340F48E38C6567"
+    }
+  ],
+  "phase5_metadata_only": [
+    {
+      "path": "results/phase5/confusion_matrix_normalized.csv",
+      "length": 1355,
+      "last_write_utc": "2026-11-26T19:37:01.2703147Z"
+    },
+    {
+      "path": "results/phase5/confusion_matrix_raw.csv",
+      "length": 388,
+      "last_write_utc": "2026-11-26T19:37:01.2543153Z"
+    },
+    {
+      "path": "results/phase5/evaluation_metadata.json",
+      "length": 3138,
+      "last_write_utc": "2026-11-26T19:37:02.5875638Z"
+    },
+    {
+      "path": "results/phase5/per_class_metrics.csv",
+      "length": 640,
+      "last_write_utc": "2026-11-26T19:37:01.2375635Z"
+    },
+    {
+      "path": "results/phase5/preservation_check.json",
+      "length": 74,
+      "last_write_utc": "2026-11-26T19:37:03.1221249Z"
+    },
+    {
+      "path": "results/phase5/preservation_hashes_after.json",
+      "length": 6908,
+      "last_write_utc": "2026-11-26T19:37:03.1221249Z"
+    },
+    {
+      "path": "results/phase5/preservation_hashes_before.json",
+      "length": 6908,
+      "last_write_utc": "2026-11-26T19:37:00.8710490Z"
+    },
+    {
+      "path": "results/phase5/test_metrics.json",
+      "length": 215,
+      "last_write_utc": "2026-11-26T19:37:01.2375635Z"
+    },
+    {
+      "path": "results/phase5/test_predictions.csv",
+      "length": 36723,
+      "last_write_utc": "2026-11-26T19:37:01.2044028Z"
+    },
+    {
+      "path": "results/phase5/mplconfig/fontlist-v3.11.0.json",
+      "length": 148687,
+      "last_write_utc": "2026-11-26T19:21:16.2958405Z"
+    },
+    {
+      "path": "results/phase5/smoke/synthetic_smoke.json",
+      "length": 392,
+      "last_write_utc": "2026-11-26T19:34:50.2884347Z"
+    },
+    {
+      "path": "results/phase5/smoke_refresh/synthetic_smoke.json",
+      "length": 392,
+      "last_write_utc": "2026-11-26T19:36:27.8922116Z"
+    },
+    {
+      "path": "reports/phase5/confusion_matrix_normalized.png",
+      "length": 141363,
+      "last_write_utc": "2026-11-26T19:37:02.1879614Z"
+    },
+    {
+      "path": "reports/phase5/confusion_matrix_raw.png",
+      "length": 114588,
+      "last_write_utc": "2026-11-26T19:37:01.7496827Z"
+    },
+    {
+      "path": "reports/phase5/final_evaluation_report.md",
+      "length": 3698,
+      "last_write_utc": "2026-11-26T19:37:02.5875638Z"
+    },
+    {
+      "path": "reports/phase5/per_class_metrics.png",
+      "length": 48239,
+      "last_write_utc": "2026-11-26T19:37:02.4210776Z"
+    }
+  ]
+}

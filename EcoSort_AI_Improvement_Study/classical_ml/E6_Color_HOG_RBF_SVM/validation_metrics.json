@@ -1,0 +1,20 @@
+{
+    "experiment": "E6_Color_HOG_RBF_SVM",
+    "features": "Color + HOG",
+    "feature_count": 4416,
+    "model": "RBF SVM",
+    "C": 10,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "training_samples": 3040,
+    "validation_samples": 761,
+    "accuracy": 0.5847568988173456,
+    "macro_precision": 0.6026161996893447,
+    "macro_recall": 0.5640654736468041,
+    "macro_f1": 0.5713005397990247,
+    "weighted_f1": 0.5767286915697811,
+    "training_time_seconds": 39.83134150505066,
+    "prediction_time_seconds": 10.458693027496338,
+    "legacy_test_images_used": 0,
+    "official_phases_1_to_5_modified": false
+}

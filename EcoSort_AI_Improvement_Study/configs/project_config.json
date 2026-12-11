@@ -1,0 +1,73 @@
+{
+  "study_name": "EcoSort AI Improvement Study",
+  "study_scope": "Separate modular study; official Phases 1-5 and Phase 4.2 are outside this configuration.",
+  "class_order": {
+    "source": "configs/class_names.json",
+    "labels": [
+      "Cardboard",
+      "Food Organics",
+      "Glass",
+      "Metal",
+      "Miscellaneous Trash",
+      "Paper",
+      "Plastic",
+      "Textile Trash",
+      "Vegetation"
+    ]
+  },
+  "input_sizes": {
+    "classical_rgb": [96, 96, 3],
+    "deep_learning_rgb": [224, 224, 3]
+  },
+  "classical": {
+    "experiment_configuration_ids": [
+      "E1", "E2", "E3", "E4", "E5", "E6",
+      "E7", "E8", "E9", "E10", "E11", "E12"
+    ],
+    "inference_configuration": {
+      "id": "E3",
+      "feature_set": "Color + LBP",
+      "feature_order": ["Color", "LBP"],
+      "feature_dimensions": [60, 10],
+      "total_feature_dimension": 70
+    }
+  },
+  "deep_learning": {
+    "comparison_architecture_ids": [
+      "EfficientNetB0",
+      "MobileNetV3Large",
+      "DenseNet121",
+      "ResNet50V2",
+      "MobileNetV3Small"
+    ],
+    "fine_tuning_configuration_ids": [
+      {
+        "id": "efficientnetb0_finetuning",
+        "status": "documented"
+      },
+      {
+        "id": "mobilenetv3large_corrected_single_augmentation",
+        "status": "documented"
+      },
+      {
+        "id": "mobilenetv3large_double_augmentation_invalid",
+        "status": "invalid_for_final_comparison"
+      }
+    ],
+    "inference_architecture_ids": [
+      "EfficientNetB0",
+      "MobileNetV3Large"
+    ],
+    "preprocessing_profile_ids": [
+      "dl2_comparison",
+      "mobilenetv3_recovery"
+    ],
+    "compatibility": {
+      "python_version": null,
+      "tensorflow_keras_versions": "Not pinned or verified by the available study metadata.",
+      "efficientnet_include_preprocessing": null,
+      "checkpoint_compatibility": "Not established by static configuration; input/output shape checks alone do not verify architecture, preprocessing, or class-index semantics."
+    }
+  },
+  "dependency_version_policy": "No package versions are pinned because a verified compatibility matrix is unavailable."
+}

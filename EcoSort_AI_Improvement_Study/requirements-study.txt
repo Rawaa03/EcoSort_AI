@@ -1,0 +1,18 @@
+# EcoSort AI Improvement Study dependencies.
+# Package versions are intentionally unpinned: this study's source metadata
+# does not establish a complete, verified compatibility matrix.
+
+# Mandatory core: arrays, Pillow image input, handcrafted LBP/HOG, sklearn
+# model factories/evaluation, and explicit joblib artifact loading.
+numpy
+Pillow
+scikit-image
+scikit-learn
+joblib
+
+# Required for Color and any feature set containing Color (cv2 import).
+opencv-python
+
+# Optional: required only for Deep Learning data pipelines and inference.
+# Uses tf.keras; no standalone keras package or GPU-specific package is listed.
+# tensorflow

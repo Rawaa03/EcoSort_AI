@@ -1,0 +1,10 @@
+{
+  "source": "saved Phase 3 train_idx only",
+  "selection_seed": 43,
+  "selection_fraction_of_training": 0.2,
+  "development_count": 3040,
+  "selection_count": 761,
+  "overlap_count": 0,
+  "test_indices_loaded": false,
+  "test_rows_used": false
+}

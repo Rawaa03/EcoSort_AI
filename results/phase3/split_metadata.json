@@ -1,0 +1,7 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "n_samples": 4752,
+  "train_count": 3801,
+  "test_count": 951
+}

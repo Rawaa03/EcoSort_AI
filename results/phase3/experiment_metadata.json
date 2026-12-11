@@ -1,0 +1,63 @@
+{
+  "seed": 42,
+  "test_size": 0.2,
+  "cv": "StratifiedKFold(n_splits=3, shuffle=True, random_state=42)",
+  "train_indices_only_for_cv": true,
+  "test_indices_used_for_scoring": false,
+  "scikit_learn": "1.9.1",
+  "models": [
+    "Logistic Regression",
+    "Linear SVM",
+    "RBF SVM",
+    "Random Forest",
+    "Extra Trees",
+    "KNN"
+  ],
+  "planned_feature_sets": [
+    "color",
+    "lbp",
+    "hog",
+    "combined"
+  ],
+  "linear_svm_implementation": "SGDClassifier(loss='hinge', max_iter=1000, tol=1e-3)",
+  "baseline_parameters": {
+    "Logistic Regression": {
+      "max_iter": 2000,
+      "scaler": "StandardScaler"
+    },
+    "Linear SVM": {
+      "estimator": "SGDClassifier",
+      "loss": "hinge",
+      "max_iter": 1000,
+      "tol": 0.001,
+      "scaler": "StandardScaler"
+    },
+    "RBF SVM": {
+      "kernel": "rbf",
+      "scaler": "StandardScaler"
+    },
+    "Random Forest": {
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "scaler": "none"
+    },
+    "Extra Trees": {
+      "n_estimators": 100,
+      "n_jobs": 1,
+      "scaler": "none"
+    },
+    "KNN": {
+      "n_neighbors": 5,
+      "scaler": "StandardScaler"
+    }
+  },
+  "python": "3.15.0",
+  "numpy": "2.5.5",
+  "pandas": "3.1.1",
+  "class_weight": "not varied in initial baseline",
+  "pca": "not used in initial baseline",
+  "evaluated_runs": 22,
+  "omissions": [
+    "RBF SVM \u00d7 HOG et Combined non tent\u00e9s : calcul du noyau et strat\u00e9gie multiclasses potentiellement co\u00fbteux \u00e0 3 800 \u00e9chantillons et 4 356/4 426 dimensions; p\u00e9rim\u00e8tre initial volontairement limit\u00e9 \u00e0 Color/LBP."
+  ]
+}

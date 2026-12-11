@@ -1,0 +1,67 @@
+[
+    {
+        "Architecture": "EfficientNetB0",
+        "Accuracy": 0.8186596583442839,
+        "Macro Precision": 0.817250474735093,
+        "Macro Recall": 0.8283302612193268,
+        "Macro F1": 0.8191969185418055,
+        "Weighted F1": 0.815869308442021,
+        "Training time (seconds)": 809.1809190439999,
+        "Epochs completed": 5.0,
+        "Epochs": NaN,
+        "Training Time (seconds)": NaN,
+        "Prediction Time (seconds)": NaN
+    },
+    {
+        "Architecture": "MobileNetV3Large",
+        "Accuracy": 0.8042049934296978,
+        "Macro Precision": 0.807557347651345,
+        "Macro Recall": 0.8189456808292882,
+        "Macro F1": 0.8093890663075203,
+        "Weighted F1": 0.8020792625855909,
+        "Training time (seconds)": NaN,
+        "Epochs completed": NaN,
+        "Epochs": 5.0,
+        "Training Time (seconds)": 202.94717049598694,
+        "Prediction Time (seconds)": 8.963362455368042
+    },
+    {
+        "Architecture": "DenseNet121",
+        "Accuracy": 0.7884362680683311,
+        "Macro Precision": 0.7898532322785983,
+        "Macro Recall": 0.7983307352119051,
+        "Macro F1": 0.7910299318022157,
+        "Weighted F1": 0.7875835737957554,
+        "Training time (seconds)": NaN,
+        "Epochs completed": NaN,
+        "Epochs": 5.0,
+        "Training Time (seconds)": 228.85108494758606,
+        "Prediction Time (seconds)": 14.534079313278198
+    },
+    {
+        "Architecture": "ResNet50V2",
+        "Accuracy": 0.7739816031537451,
+        "Macro Precision": 0.7818065283602303,
+        "Macro Recall": 0.7743518949519815,
+        "Macro F1": 0.7731025661013206,
+        "Weighted F1": 0.7709441178868567,
+        "Training time (seconds)": NaN,
+        "Epochs completed": NaN,
+        "Epochs": 5.0,
+        "Training Time (seconds)": 204.7164022922516,
+        "Prediction Time (seconds)": 10.690455436706543
+    },
+    {
+        "Architecture": "MobileNetV3Small",
+        "Accuracy": 0.7240473061760841,
+        "Macro Precision": 0.7252265630231377,
+        "Macro Recall": 0.7245697113612314,
+        "Macro F1": 0.723004490386456,
+        "Weighted F1": 0.7209372842084261,
+        "Training time (seconds)": NaN,
+        "Epochs completed": NaN,
+        "Epochs": 5.0,
+        "Training Time (seconds)": 174.8968768119812,
+        "Prediction Time (seconds)": 10.238616704940796
+    }
+]

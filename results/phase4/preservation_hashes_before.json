@@ -1,0 +1,67 @@
+[
+  {
+    "Path": "data\\processed\\feature_manifest.json",
+    "SHA256": "5C0A7197DC0D123B1ADBB6C9C4DF0AE5D55C0EB2B26923712C7A678EC010D89D",
+    "Length": 188215
+  },
+  {
+    "Path": "data\\processed\\feature_matrices.npz",
+    "SHA256": "6A7CE4BB147642995AA1F92CE74EF2DFE6AB38CF8DAE9DA171DD7A5C3491EA76",
+    "Length": 132966133
+  },
+  {
+    "Path": "reports\\phase3\\accuracy_comparison.png",
+    "SHA256": "82782F91833267290EC75BC9FCD97509207BC8E99DF16A00E811FFBA26FF9342",
+    "Length": 60997
+  },
+  {
+    "Path": "reports\\phase3\\baseline_report.md",
+    "SHA256": "54966FF4CFC6791CB9EFBF5CA0A90E109187B9D4BD1CB1120539CF70E734C6EA",
+    "Length": 3507
+  },
+  {
+    "Path": "reports\\phase3\\macro_f1_comparison.png",
+    "SHA256": "4EE1706958B3121B890DC2045133556E51B84A2481E3BA63CC39A489092B2304",
+    "Length": 60830
+  },
+  {
+    "Path": "results\\phase3\\accuracy_by_feature.csv",
+    "SHA256": "7F8C3C99912D20F299A7E1866BB987BA9ABE21F021B35819C7F1B821ED14DA63",
+    "Length": 528
+  },
+  {
+    "Path": "results\\phase3\\baseline_results.csv",
+    "SHA256": "D06447F30109F7CF47AF7521B13E411315304B020B5EDBD25FADCEAD69814B17",
+    "Length": 6277
+  },
+  {
+    "Path": "results\\phase3\\comparison_by_feature.csv",
+    "SHA256": "47D137ACF78E816E7774073E8A20EC9950BF7367CB3E0759FA05619751EB0FC6",
+    "Length": 6277
+  },
+  {
+    "Path": "results\\phase3\\experiment_metadata.json",
+    "SHA256": "C2BF3D0BF546D83EEC74EDBBE76722441746D719AEBF22D613B5217BEF46A6C5",
+    "Length": 1677
+  },
+  {
+    "Path": "results\\phase3\\feasibility_probes.jsonl",
+    "SHA256": "2AFB54FA71758E1BFE1F15D9D0A7549F82FDC7716ECB8ABC056E68D45470701F",
+    "Length": 450
+  },
+  {
+    "Path": "results\\phase3\\macro_f1_by_feature.csv",
+    "SHA256": "004EA405E111A84521CE302EEF675CE8874D1A27FF21A1F2B6F92942F06C25DC",
+    "Length": 527
+  },
+  {
+    "Path": "results\\phase3\\split_indices.npz",
+    "SHA256": "9EF4F91141AEF15FFA78EBBDDD8EDFA62835011C5D2AD8AB3BB374F1FAECDE9F",
+    "Length": 12055
+  },
+  {
+    "Path": "results\\phase3\\split_metadata.json",
+    "SHA256": "3BD3E7F3F2D98B542E36749882C52ED75C352893598C07ABBB289A37AD1E0676",
+    "Length": 107
+  }
+]

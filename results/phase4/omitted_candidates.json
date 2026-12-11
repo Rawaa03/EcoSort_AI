@@ -1,0 +1,10 @@
+[
+  {
+    "group_key": "random_forest__combined",
+    "candidate_id": "random_004",
+    "model": "Random Forest",
+    "feature_set": "combined",
+    "params_json": "{\"classifier__class_weight\":\"balanced\",\"classifier__max_depth\":40,\"classifier__max_features\":0.5,\"classifier__min_samples_leaf\":2,\"classifier__n_estimators\":150}",
+    "reason": "max_features=0.5, n_estimators=150, max_depth=40, class_weight='balanced', min_samples_leaf=2; premier pli non termin\u00e9 apr\u00e8s plusieurs minutes, tandis que la r\u00e9f\u00e9rence RF \u00d7 Combined prenait environ 16 s/pli."
+  }
+]

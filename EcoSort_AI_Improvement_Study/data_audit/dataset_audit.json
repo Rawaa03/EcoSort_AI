@@ -1,0 +1,22 @@
+{
+  "repository": "shahzaibvohra/realwaste",
+  "revision": "c626504f80c98ffe0d437e8ebf65a642e8d9fdba",
+  "image_count": 4752,
+  "class_counts": {
+    "Cardboard": 461,
+    "Food Organics": 411,
+    "Glass": 420,
+    "Metal": 790,
+    "Miscellaneous Trash": 495,
+    "Paper": 500,
+    "Plastic": 921,
+    "Textile Trash": 318,
+    "Vegetation": 436
+  },
+  "invalid_images": 0,
+  "dimensions": {
+    "(524, 524)": 4752
+  },
+  "previous_split_training_labels_match": true,
+  "previous_split_testing_labels_match": true
+}

@@ -1,0 +1,15 @@
+{
+    "architecture": "MobileNetV3Large",
+    "checkpoint": "/content/gdrive/MyDrive/EcoSort_AI_Improvement_Study/deep_learning/fine_tuning/mobilenetv3large/corrected_single_augmentation_20261205_082012/resumed_20261205_084954/mobilenetv3large_resumed_best.keras",
+    "checkpoint_sha256": "b91539e936ea480adb8eedafd41634127ceb560fa08515be8bc271b962f479aa",
+    "validation_images": 761,
+    "accuracy": 0.8160315374507228,
+    "macro_precision": 0.8150264610527427,
+    "macro_recall": 0.8248505754226441,
+    "macro_f1": 0.8173955394461311,
+    "weighted_precision": 0.8183213416466968,
+    "weighted_recall": 0.8160315374507228,
+    "weighted_f1": 0.8145504844489386,
+    "legacy_test_used": false,
+    "checkpoint_epoch": "Recovered checkpoint; epoch 7 state verified by optimizer iterations"
+}

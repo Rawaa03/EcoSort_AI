@@ -1,0 +1,21 @@
+{
+  "dataset_images": 4752,
+  "training_images": 3801,
+  "legacy_test_images": 951,
+  "classes": {
+    "Cardboard": 461,
+    "Food Organics": 411,
+    "Glass": 420,
+    "Metal": 790,
+    "Miscellaneous Trash": 495,
+    "Paper": 500,
+    "Plastic": 921,
+    "Textile Trash": 318,
+    "Vegetation": 436
+  },
+  "unique_sha256": 4752,
+  "duplicate_hash_groups": [],
+  "split_source": "Color_HOG_Experiment/experiment_split.npz",
+  "split_exactly_reconstructed": true,
+  "test_role": "Previously evaluated legacy benchmark; not an untouched test"
+}

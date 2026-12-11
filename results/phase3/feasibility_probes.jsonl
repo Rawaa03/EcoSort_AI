@@ -1,0 +1,2 @@
+{"model": "KNN", "feature_set": "hog", "probe_train_samples": 500, "probe_query_samples": 100, "fit_time_s": 0.09973519999766722, "query_time_s": 0.1814695000066422, "projected_full_fold_query_time_s": 6.895841000252403}
+{"model": "KNN", "feature_set": "combined", "probe_train_samples": 500, "probe_query_samples": 100, "fit_time_s": 0.09156140001141466, "query_time_s": 0.06564519999665208, "projected_full_fold_query_time_s": 2.494517599872779}
